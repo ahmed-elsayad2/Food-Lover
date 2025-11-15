@@ -1,0 +1,363 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Quicksand", sans-serif;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+header{
+    background:  linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(images/home_bg.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+nav img{
+    width: 100px;
+}
+nav{
+    height: 20%;
+    padding: 8px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 45%;
+}
+nav ul li a:hover{
+    padding-bottom: 5px;
+    border-bottom: 3px solid goldenrod;
+}
+.text{
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    line-height: 2;
+}
+.text span{
+    color: goldenrod;
+}
+.text h1{
+    font-weight: bolder;
+    font-size: 40px;
+}
+.text p{
+    margin-bottom: 30px;
+}
+.text a{
+    border: 1px white solid;
+    padding: 10px;
+    border-radius: 10px;
+}
+.text a:hover{
+    transition: all 1s ease-out;
+    background-color: goldenrod;
+    border: 0;
+    color: black;
+}
+
+.sec1{
+    height: 90vh;
+    width: 85%;
+    margin: auto;
+}
+.h1{
+    text-align: center;
+    line-height: 2;
+    margin-bottom: 50px;
+}
+.h1 h2{
+    font-size: 35px;
+}
+.h1 p{
+    font-size: 15px;
+    color: rgb(74, 73, 73);
+}
+.about{
+    display: flex;
+    gap: 30px;
+}
+.p1{
+    width: 50%;
+}
+.p1 p{
+    color: rgb(74, 73, 73);
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.p1 a{
+    background-color: rgb(14, 15, 30);
+    padding: 10px;
+    border-radius: 10px;
+}
+.p1 a:hover{
+    background-color: white;
+    border: goldenrod 1px solid;
+    color: black;
+    transform: all 0.5s ease-out;
+}
+.p2{
+    width: 40%;
+}
+.p2 img{
+    width: 130%;
+}
+.offers{
+    background: url(images/offer-background.jpg);
+    background-position: center;
+    background-size: cover;
+    padding: 50px 0;
+    text-align: center;
+}
+.offers-head h3{
+    color: goldenrod;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+.offers-head p{
+    color: white;
+    margin-bottom: 50px;
+}
+.dishes{
+    display: flex;
+    width: 85%;
+    margin: auto;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    gap: 5%;
+}
+.dish{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.dish img{
+    width: 200px;
+    margin-bottom: 20px;
+}
+.dish h3{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.dish p{
+    margin-bottom: 20px;
+    color: #bbbaba;
+}
+.dish del{
+    color: #bbbaba;
+    margin-right: 10px;
+}
+.dish span{
+    color: goldenrod;
+}
+.menu{
+    background-color: beige;
+    padding: 50px 0;
+}
+.menu-head{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.menu-head h4{
+    font-size: 40px;
+    color: goldenrod;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.menu-head p{
+    color: #bbbaba;
+}
+.mini-menu{
+    width: 85%;
+    display: flex;
+    gap: 40px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+.left,
+.right{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.food img{
+    width: 100px;
+    border-radius: 50%;
+}
+.food{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.spbe{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 1px #bbbaba dashed;
+}
+.text1 p{
+    margin-top: 10px;
+}
+.text1 span{
+    color: goldenrod;
+}
+.menu .a{
+    width: 100%;
+    text-align: center;
+}
+.a a{
+    width: 100%;
+    text-transform: uppercase;
+    background-color: goldenrod;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.day-time{
+    background: url(images/daytime_bg.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 0;
+}
+.day-time div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+}
+.day-time div img{
+    width: 80px;
+    height: 70px;
+    margin-bottom:20px ;
+}
+.day-time div h3{
+    margin-bottom: 16px;
+    font-size: 30px;
+}
+.gallary{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(images/offer-background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 55px 0 99px 0;
+    background-size: cover;
+    text-align: center;
+}
+.gallary-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 95px 0 40px 0;
+
+}
+.gallary-title h3{
+    font-size: 40px;
+    color: white;
+}
+.gallary-body img{
+    width: 95%;
+    max-width: 350px;
+    height: 230px;
+    display: block;
+    border-radius: 20px;
+    opacity: 0.6;
+    transition: 1s;
+    
+}
+.gallary-body{
+    text-align: center;
+    display: grid;
+    grid-template-columns:repeat(3,1fr) ;
+    justify-items: center;
+    align-items: center;
+    max-width: 1100px;
+    gap: 25px;
+    margin: 0 auto;
+}
+.gallary-body img:hover{
+    opacity: 1;
+    
+}
+.contact{
+    background-color: beige;
+}
+.form{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 70px 0;
+    
+}
+.form .left div{
+     margin-bottom: 30px;
+}
+.left div h3{
+    margin-bottom: 15px;
+}
+.left div p{
+    color: #9b9999;
+}
+.left div .icons{
+    font-size: 28px;
+}
+.right{
+    min-width: 250px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    
+}
+.right input, textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+}
+#subm{
+    width: 25%;
+    font-size: 12px;
+    padding: 10px 5px 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: gold;
+    color: white;
+}
+.container{
+    max-width: 1100px;
+    margin:auto;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 13px 0;
+    background-color: grey;
+    color: white;
+}
